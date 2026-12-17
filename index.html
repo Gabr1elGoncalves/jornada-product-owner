@@ -1,0 +1,670 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7fb">
+  <title>Jornada Product Owner | Portfólio de Gabriel</title>
+  <style>
+    :root{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:#20233b;background:#f5f6fa;font-synthesis:none;text-rendering:optimizeLegibility}
+    *{box-sizing:border-box}
+    body{margin:0;min-width:320px;font-size:16px;line-height:1.55}
+    button,input,textarea,select{font:inherit}
+    button{cursor:pointer}
+    a{color:inherit}
+    :focus-visible{outline:3px solid #8a83ff;outline-offset:2px}
+    .demo-banner{max-width:1320px;margin:0 auto 14px;padding:12px 15px;background:#fff7e5;border:1px solid #f0dfb5;border-radius:12px;color:#695522;font-size:13px}.demo-banner strong{color:#493b18}@media(max-width:760px){.demo-banner{margin:0 0 12px}}
+    .shell{min-height:100vh;display:grid;grid-template-columns:250px minmax(0,1fr)}
+    .sidebar{position:sticky;top:0;height:100vh;background:#20233b;color:#f7f7ff;padding:26px 17px 20px;display:flex;flex-direction:column;gap:28px}
+    .brand{display:flex;gap:12px;align-items:center;padding:0 10px}
+    .brand-mark{width:39px;height:39px;border-radius:13px;background:linear-gradient(140deg,#8377ff,#5e4bdc);display:grid;place-items:center;font-weight:800;color:white;letter-spacing:-1px}
+    .brand strong{display:block;font-size:15px;line-height:1.25}
+    .brand small{color:#b9bdd8;font-size:12px}
+    .side-label{padding:0 12px;color:#9ca3c4;font-size:11px;text-transform:uppercase;letter-spacing:.12em;font-weight:700}
+    .nav{display:grid;gap:5px}
+    .nav button{border:0;background:transparent;color:#c8cbe0;text-align:left;padding:11px 12px;border-radius:11px;font-size:14px;display:flex;align-items:center;gap:11px}
+    .nav button:hover{background:#2b2f4b;color:#fff}
+    .nav button.active{background:#36395a;color:#fff;box-shadow:inset 3px 0 #9a8fff}
+    .nav-icon{width:21px;height:21px;display:grid;place-items:center;font-size:15px;color:#b8b1ff}
+    .side-spacer{flex:1}
+    .side-card{padding:15px;border:1px solid #383c5d;border-radius:14px;background:#292d49}
+    .side-card strong{display:block;font-size:13px;margin-bottom:4px}
+    .side-card p{margin:0;color:#c2c5d9;font-size:12px}
+    .side-card .mini-track{margin:13px 0 8px;height:5px;background:#424665;border-radius:9px;overflow:hidden}
+    .side-card .mini-track span{display:block;height:100%;background:#9c91ff;border-radius:9px}
+    .side-foot{color:#969bbb;font-size:11px;padding:0 9px}
+    .main{min-width:0;padding:24px clamp(18px,4vw,54px) 60px}
+    .topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;max-width:1320px;margin:0 auto 28px}
+    .crumb{font-size:13px;color:#767a94}
+    .top-actions{display:flex;align-items:center;gap:9px}
+    .save-state{font-size:12px;color:#6f7388;display:flex;align-items:center;gap:7px;white-space:nowrap}
+    .save-dot{width:8px;height:8px;background:#32b583;border-radius:50%}
+    .button{border:1px solid #dfe1ea;background:#fff;color:#363951;border-radius:10px;padding:9px 13px;font-size:13px;font-weight:650;transition:background .15s,border .15s}
+    .button:hover{background:#f1f0ff;border-color:#c6c1ff}
+    .button.primary{background:#5e50df;border-color:#5e50df;color:white}
+    .button.primary:hover{background:#4e41c7}
+    .button.dark{background:#252943;color:#fff;border-color:#252943}
+    .button.subtle{background:transparent}
+    .button.small{padding:7px 10px;font-size:13px}
+    .button:disabled{opacity:.55;cursor:not-allowed}
+    .content{max-width:1320px;margin:0 auto}
+    .view{display:none}
+    .view.active{display:block}
+    .eyebrow{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#6256d8;font-weight:750}
+    h1,h2,h3,h4,p{margin-top:0}
+    h1{font-size:clamp(27px,4vw,38px);line-height:1.12;letter-spacing:-.04em;margin-bottom:9px;color:#20233b}
+    h2{font-size:23px;line-height:1.25;letter-spacing:-.025em;margin-bottom:8px}
+    h3{font-size:17px;line-height:1.3;margin-bottom:6px}
+    h4{font-size:14px;margin-bottom:5px}
+    .muted{color:#75798e}
+    .small-text{font-size:13px;color:#75798e}
+    .page-intro{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:23px}
+    .page-intro p{margin:0;color:#71758c;max-width:680px}
+    .grid{display:grid;gap:16px}
+    .stats{grid-template-columns:repeat(4,minmax(0,1fr));margin:22px 0}
+    .card{background:white;border:1px solid #e8e9f0;border-radius:17px;padding:21px;box-shadow:0 4px 18px rgba(30,35,70,.035)}
+    .stat-card{display:flex;align-items:center;gap:14px;min-height:105px}
+    .stat-icon{flex:0 0 40px;height:40px;border-radius:13px;background:#f0efff;color:#6458dc;display:grid;place-items:center;font-size:17px;font-weight:750}
+    .stat-value{font-size:24px;font-weight:780;letter-spacing:-.04em;line-height:1.05}
+    .stat-label{font-size:12px;color:#7b7f93;margin-top:5px}
+    .hero-card{position:relative;overflow:hidden;border:0;background:linear-gradient(119deg,#302c5b 0%,#5146a7 53%,#6f64d5 100%);color:#fff;padding:28px 30px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px;align-items:center}
+    .hero-card:after{content:"";position:absolute;width:310px;height:310px;border:1px solid rgba(255,255,255,.12);border-radius:50%;right:5%;top:-205px;box-shadow:0 0 0 35px rgba(255,255,255,.035),0 0 0 75px rgba(255,255,255,.025)}
+    .hero-card h2{color:#fff;font-size:25px;margin:6px 0 9px}
+    .hero-card p{margin:0;color:#e0def8;max-width:680px}
+    .hero-card .eyebrow{color:#c8c1ff}
+    .hero-side{position:relative;z-index:1;display:flex;align-items:center;gap:15px}
+    .ring{--progress:0%;width:84px;height:84px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(#b6ffe0 var(--progress),rgba(255,255,255,.17) 0);position:relative}
+    .ring:before{content:"";position:absolute;inset:7px;background:#5249a4;border-radius:50%}
+    .ring strong{position:relative;font-size:19px}
+    .hero-side small{display:block;color:#e4e2fb;font-size:12px;max-width:95px}
+    .section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin:28px 0 14px}
+    .section-head p{margin:0;color:#7a7e93;font-size:13px}
+    .focus-grid{grid-template-columns:minmax(0,1.4fr) minmax(260px,.8fr);align-items:stretch}
+    .focus-card{padding:24px}
+    .focus-tag,.pill{display:inline-flex;align-items:center;gap:6px;border-radius:100px;background:#f0efff;color:#5f53d1;padding:5px 10px;font-size:11px;font-weight:750;letter-spacing:.02em}
+    .focus-card h3{font-size:21px;margin:12px 0 7px}
+    .focus-card p{color:#6f7389;margin-bottom:17px}
+    .focus-meta{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}
+    .chip{display:inline-flex;background:#f3f4f8;color:#62667e;border-radius:8px;padding:5px 9px;font-size:11px}
+    .next-card{background:#edf9f5;border-color:#d9f1e8}
+    .next-card .focus-tag{background:#d9f4e9;color:#267d61}
+    .next-card h3{font-size:18px;margin:13px 0 8px}
+    .next-card p{font-size:13px;color:#587568}
+    .module-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .module-card{padding:17px 18px;transition:transform .15s,border-color .15s}
+    .module-card:hover{transform:translateY(-2px);border-color:#c8c4f4}
+    .module-top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+    .module-number{font-size:11px;font-weight:750;color:#6559d7;letter-spacing:.08em;text-transform:uppercase}
+    .module-card h3{font-size:15px;margin:5px 0 7px}
+    .module-card p{font-size:12px;color:#777b91;margin:0 0 14px}
+    .progress-track{height:6px;background:#ececf2;border-radius:9px;overflow:hidden}
+    .progress-track span{display:block;height:100%;background:#7064e4;border-radius:9px}
+    .module-foot{display:flex;justify-content:space-between;align-items:center;color:#85889b;font-size:11px;margin-top:8px}
+    .module-card.current{border-color:#a9a2ff;box-shadow:0 0 0 2px #efedff}
+    .lesson-layout{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(290px,.75fr);gap:17px;align-items:start}
+    .lesson-main{display:grid;gap:16px}
+    .lesson-aside{display:grid;gap:16px}
+    .lesson-title{font-size:29px;margin:9px 0 9px}
+    .lesson-lead{font-size:15px;color:#666b82;max-width:800px}
+    .objective{border-left:3px solid #6d60df;padding:4px 0 4px 15px;margin:18px 0 2px;color:#454963}
+    .content-list{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:9px}
+    .content-list li{position:relative;padding-left:24px;color:#4f536b}
+    .content-list li:before{content:"";position:absolute;left:1px;top:8px;width:9px;height:9px;border-radius:3px;background:#8a80ec}
+    .challenge{background:#fffaf0;border:1px solid #f4e8c9;border-radius:14px;padding:18px}
+    .challenge .eyebrow{color:#9a6d1d}
+    .challenge p{color:#68572f;margin:8px 0 0}
+    .tip-card{background:#f0efff;border-color:#e4e1ff}
+    .tip-card p{margin:8px 0 0;color:#4f4c78}
+    .next-mini{background:#eef8f5;border-color:#dcefe8}
+    .next-mini p{margin:8px 0 0;color:#587568;font-size:13px}
+    .form-card{padding:22px}
+    .form-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:14px}
+    .form-head p{margin:0;font-size:13px;color:#777b90}
+    label.field-label{display:block;font-size:14px;font-weight:700;color:#42465e;margin:13px 0 7px}
+    textarea,input[type="text"],select{width:100%;border:1px solid #dfe1ea;background:#fff;border-radius:11px;padding:12px 13px;color:#282c44}
+    textarea{min-height:152px;resize:vertical;line-height:1.6}
+    textarea::placeholder,input::placeholder{color:#a0a3b2}
+    select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,#777b91 50%),linear-gradient(135deg,#777b91 50%,transparent 50%);background-position:calc(100% - 17px) 50%,calc(100% - 12px) 50%;background-size:5px 5px,5px 5px;background-repeat:no-repeat;padding-right:35px}
+    .button-row{display:flex;align-items:center;flex-wrap:wrap;gap:9px;margin-top:14px}
+    .review-box{margin-top:15px;padding-top:15px;border-top:1px solid #ececf2}
+    .review-note{font-size:12px;color:#7a7e91;margin:6px 0 0}
+    .status-select{max-width:225px}
+    .lesson-actions{display:flex;flex-wrap:wrap;gap:8px}
+    .curriculum{display:grid;gap:13px}
+    .module-accordion{padding:0;overflow:hidden}
+    .module-accordion summary{list-style:none;cursor:pointer;padding:19px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+    .module-accordion summary::-webkit-details-marker{display:none}
+    .module-accordion summary:hover{background:#fafaff}
+    .module-summary-title{display:flex;align-items:flex-start;gap:13px}
+    .module-index{width:37px;height:37px;flex:0 0 37px;border-radius:12px;background:#f0efff;color:#6559d7;display:grid;place-items:center;font-size:12px;font-weight:800}
+    .module-summary-title strong{display:block;font-size:15px}
+    .module-summary-title small{display:block;color:#7b7f92;font-size:12px;margin-top:3px}
+    .lesson-row{border-top:1px solid #f0f0f4;padding:12px 20px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center}
+    .lesson-row.current{background:#f6f5ff}
+    .lesson-row-title{display:flex;align-items:center;gap:10px;min-width:0}
+    .lesson-row-title button{border:0;background:none;padding:0;text-align:left;color:#343850;font-weight:650;font-size:13px}
+    .lesson-row-title button:hover{color:#5d52d2}
+    .status-dot{width:9px;height:9px;border-radius:50%;background:#c6c8d3;flex:0 0 9px}
+    .status-dot.in_progress{background:#e4a441}
+    .status-dot.completed{background:#28a77a}
+    .status-dot.review_requested{background:#7468e6}
+    .status-text{color:#85899b;font-size:11px;white-space:nowrap}
+    .practice-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .practice-card{cursor:pointer;text-align:left;width:100%;min-height:147px}
+    .practice-card.selected{border-color:#9c95f4;box-shadow:0 0 0 2px #efedff}
+    .practice-card h3{font-size:15px;margin:10px 0 5px}
+    .practice-card p{font-size:12px;color:#777b90;margin:0}
+    .practice-form{margin-top:17px}
+    .practice-prompt{background:#f7f7fb;border-radius:12px;padding:15px;color:#585d75;margin:12px 0 15px;font-size:14px}
+    .history-list{display:grid;gap:10px}
+    .history-row{display:grid;grid-template-columns:10px minmax(0,1fr) auto;gap:13px;align-items:center;padding:15px 17px}
+    .history-row p{margin:3px 0 0;color:#7a7e92;font-size:12px}
+    .history-date{font-size:11px;color:#85899b;text-align:right;white-space:nowrap}
+    .skill-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .skill-row{display:grid;grid-template-columns:minmax(120px,1fr) minmax(130px,1.1fr) 60px;gap:12px;align-items:center;padding:15px 17px}
+    .skill-row strong{font-size:13px}
+    .skill-row small{display:block;font-size:11px;color:#85899b;margin-top:3px}
+    .skill-track{height:7px;background:#ececf2;border-radius:10px;overflow:hidden}
+    .skill-track span{display:block;height:100%;background:#69b898;border-radius:10px}
+    .empty{padding:28px;text-align:center;color:#7b7f92}
+    .empty strong{display:block;color:#343850;margin-bottom:5px}
+    .toast{position:fixed;right:20px;bottom:20px;background:#222640;color:#fff;padding:11px 15px;border-radius:11px;box-shadow:0 10px 35px rgba(25,30,60,.2);font-size:13px;opacity:0;transform:translateY(8px);transition:all .2s;pointer-events:none;z-index:10}
+    .toast.show{opacity:1;transform:translateY(0)}
+    .mobile-brand{display:none}
+    .month-chip{background:#e9e7ff;color:#5f53d1;border-radius:7px;padding:4px 7px;font-size:10px;font-weight:800;letter-spacing:.06em}
+    .callout{padding:14px 16px;border-radius:12px;background:#f4f4f8;color:#656a80;font-size:13px}
+    .separator{height:1px;background:#ececf2;margin:20px 0}
+    .review-label{color:#6256d8}
+    @media(max-width:1050px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.module-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.practice-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:760px){.shell{display:block}.sidebar{position:static;height:auto;padding:12px 15px;display:block}.brand{padding:0}.brand-mark{width:35px;height:35px}.side-label,.side-card,.side-spacer,.side-foot{display:none}.nav{display:flex;overflow:auto;gap:4px;margin-top:12px}.nav button{flex:0 0 auto;padding:8px 10px;font-size:12px}.nav-icon{display:none}.main{padding:17px 14px 38px}.topbar{margin-bottom:20px}.topbar .crumb{display:none}.top-actions{width:100%;justify-content:space-between}.save-state{font-size:11px}.button{padding:8px 10px}.page-intro{display:block}.page-intro .button-row{margin-top:14px}.hero-card{grid-template-columns:1fr;padding:22px}.hero-side{justify-content:flex-start}.focus-grid,.lesson-layout{grid-template-columns:1fr}.module-grid,.practice-grid{grid-template-columns:1fr}.stats{gap:9px}.stat-card{padding:14px;min-height:88px;gap:10px}.stat-icon{width:34px;height:34px;flex-basis:34px}.stat-value{font-size:20px}.stat-label{font-size:11px}.lesson-title{font-size:24px}.skill-grid{grid-template-columns:1fr}.skill-row{grid-template-columns:minmax(100px,1fr) minmax(90px,1fr) 52px;padding:12px}.history-row{grid-template-columns:10px minmax(0,1fr)}.history-date{grid-column:2;text-align:left}.top-actions .button.subtle{display:none}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">PO</div>
+        <div><strong>Jornada Product Owner</strong><small>Mentoria de 12 meses</small></div>
+      </div>
+      <div class="side-label">Sua jornada</div>
+      <nav class="nav" aria-label="Navegação principal">
+        <button type="button" data-view="overview" class="active"><span class="nav-icon" aria-hidden="true">⌂</span>Visão geral</button>
+        <button type="button" data-view="curriculum"><span class="nav-icon" aria-hidden="true">▤</span>Trilha de aulas</button>
+        <button type="button" data-view="practice"><span class="nav-icon" aria-hidden="true">✳</span>Área prática</button>
+        <button type="button" data-view="history"><span class="nav-icon" aria-hidden="true">◷</span>Histórico</button>
+        <button type="button" data-view="skills"><span class="nav-icon" aria-hidden="true">⌁</span>Competências</button>
+      </nav>
+      <div class="side-spacer"></div>
+      <div class="side-card">
+        <strong id="side-progress-label">0 de 72 aulas concluídas</strong>
+        <p>Avance no seu ritmo e retome de onde parou.</p>
+        <div class="mini-track" aria-hidden="true"><span id="side-progress-bar" style="width:0%"></span></div>
+        <p id="side-progress-percent">0% da trilha concluída</p>
+      </div>
+      <div class="side-foot">Seus registros são salvos na sua conta.</div>
+    </aside>
+    <main class="main">
+      <div class="demo-banner"><strong>Demonstração pública com dados fictícios.</strong> O progresso e as notas ficam somente neste navegador. Não registre informações reais de clientes ou da empresa.</div>
+      <div class="topbar">
+        <div class="crumb">Jornada de desenvolvimento <span aria-hidden="true">/</span> Product Owner</div>
+        <div class="top-actions">
+          <div class="save-state" id="save-state" aria-live="polite"><span class="save-dot"></span><span>Conectando seus registros…</span></div>
+          <button class="button subtle small" type="button" id="export-backup">Exportar backup</button>
+          <label class="button subtle small" for="import-backup" role="button">Importar backup</label>
+          <input id="import-backup" type="file" accept="application/json,.json" hidden>
+        </div>
+      </div>
+      <div class="content">
+        <section id="view-overview" class="view active" aria-label="Visão geral"></section>
+        <section id="view-curriculum" class="view" aria-label="Trilha de aulas"></section>
+        <section id="view-lesson" class="view" aria-label="Aula atual"></section>
+        <section id="view-practice" class="view" aria-label="Área prática"></section>
+        <section id="view-history" class="view" aria-label="Histórico das aulas"></section>
+        <section id="view-skills" class="view" aria-label="Competências trabalhadas"></section>
+      </div>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script>window.JOURNEY_DATA={"modules":[{"id":"m01","title":"Transição e fundamentos de Product Ownership","focus":"Construir uma identidade profissional orientada a valor, clientes e decisões.","outcome":"Explicar o papel de Product Owner no contexto do seu trabalho e desenhar um plano de desenvolvimento realista.","lessons":[{"id":"m01a01","title":"Do papel ao impacto","objective":"Reconhecer como decisões de produto conectam necessidades de clientes, objetivos do negócio e trabalho do time.","content":["Produto como sistema de valor","Responsabilidade por resultados","Decisões de produto no dia a dia"],"challenge":"Mapeie uma iniciativa recente do seu trabalho: que problema motivou a iniciativa, quem foi afetado e qual resultado deveria mudar? Registre também o que ainda não sabe.","tip":"Separe o que foi entregue do que mudou para o usuário ou para o negócio.","skills":["Product mindset","Ownership"]},{"id":"m01a02","title":"PO, PM e outros papéis de produto","objective":"Distinguir responsabilidades de Product Owner, Product Manager, Scrum Master, Tech Lead e stakeholders sem depender apenas do título do cargo.","content":["Responsabilidades e direitos de decisão","Variações entre organizações","Colaboração entre produto, negócio e engenharia"],"challenge":"Compare as responsabilidades reais do seu contexto com dois papéis de produto que você conhece. Aponte sobreposições, lacunas e decisões sem responsável claro.","tip":"Descreva comportamentos observáveis; nomes de cargo variam de empresa para empresa.","skills":["Ownership","Comunicação"]},{"id":"m01a03","title":"Outputs, outcomes e impacto","objective":"Transformar uma lista de entregas em hipóteses sobre resultados para clientes e para o negócio.","content":["Output versus outcome","Sinais de adoção e valor","Cadeia entre trabalho e impacto"],"challenge":"Escolha uma entrega recente. Escreva qual comportamento do cliente deveria mudar e qual evidência indicaria que a mudança aconteceu.","tip":"Use verbos de comportamento, como concluir, encontrar, comprar ou reduzir.","skills":["Métricas","Product mindset"]},{"id":"m01a04","title":"Accountability e limites de decisão","objective":"Definir decisões que o PO deve conduzir, decisões compartilhadas e situações que precisam de escalonamento.","content":["Accountability sem controle total","Guardrails e restrições","Decisões reversíveis e irreversíveis"],"challenge":"Liste cinco decisões recorrentes do seu produto e proponha quem precisa participar, quem decide e qual contexto falta para decidir com confiança.","tip":"Comece pelas decisões que mais atrasam o fluxo do time.","skills":["Ownership","Liderança"]},{"id":"m01a05","title":"Mapa de stakeholders","objective":"Identificar pessoas, interesses e dependências que influenciam uma iniciativa de produto.","content":["Stakeholders internos e externos","Influência e interesse","Acordos de comunicação"],"challenge":"Desenhe o mapa de stakeholders de uma iniciativa real e identifique uma expectativa conflitante que precisa ser tratada.","tip":"Registre o interesse por trás de cada pedido antes de negociar a solução.","skills":["Comunicação","Stakeholder management"]},{"id":"m01a06","title":"Plano pessoal de transição","objective":"Definir evidências de desenvolvimento para a transição profissional ao longo dos próximos 12 meses.","content":["Competências atuais e lacunas","Evidências de prática","Ritmo sustentável de aprendizagem"],"challenge":"Monte um plano de desenvolvimento com três competências, evidências que pretende produzir e pessoas que podem revisar seu trabalho.","tip":"Escolha evidências que possam ser observadas em entregas reais.","skills":["Autodesenvolvimento","Ownership"]}]},{"id":"m02","title":"Product thinking, valor e estratégia","focus":"Conectar visão, proposta de valor e escolhas de produto a resultados.","outcome":"Articular por que o produto existe, para quem e quais resultados priorizar.","lessons":[{"id":"m02a01","title":"Visão de produto","objective":"Formular uma direção de longo prazo que ajude o time a fazer escolhas coerentes.","content":["Visão versus roadmap","Usuário e mudança desejada","Horizonte de produto"],"challenge":"Escreva uma versão inicial da visão de um produto que você conhece e registre quais decisões ela ajuda a orientar.","tip":"Uma visão útil descreve mudança para alguém, não uma lista de funcionalidades.","skills":["Estratégia","Product thinking"]},{"id":"m02a02","title":"Proposta de valor","objective":"Relacionar necessidades de um segmento a benefícios e alternativas disponíveis.","content":["Jobs e necessidades","Benefícios funcionais e emocionais","Alternativas atuais"],"challenge":"Escolha um segmento e registre o que ele tenta realizar, quais obstáculos enfrenta e quais alternativas usa hoje.","tip":"Inclua planilhas, mensagens e processos manuais entre as alternativas.","skills":["Discovery","Estratégia"]},{"id":"m02a03","title":"Ciclo de vida do produto","objective":"Reconhecer como o foco de produto muda entre exploração, crescimento, maturidade e renovação.","content":["Product lifecycle","Sinais de maturidade","Decisões de investimento"],"challenge":"Avalie um produto do seu contexto: quais sinais sugerem seu estágio atual e que pergunta de produto se torna mais importante nesse estágio?","tip":"Use dados e comportamentos observáveis, não apenas idade do produto.","skills":["Estratégia","Pesquisa"]},{"id":"m02a04","title":"Estratégia versus tática","objective":"Separar escolhas estratégicas de planos operacionais e explicar as renúncias envolvidas.","content":["Onde jogar e como vencer","Trade-offs","Coerência entre objetivos e iniciativas"],"challenge":"Analise uma prioridade atual e registre que escolha estratégica ela representa, que alternativa foi deixada de lado e por quê.","tip":"Uma prioridade sem renúncia costuma ser apenas uma lista de desejos.","skills":["Estratégia","Priorização"]},{"id":"m02a05","title":"Outcomes e árvore de oportunidades","objective":"Ligar um resultado desejado a oportunidades de cliente e possíveis soluções sem pular a investigação.","content":["Outcome tree","Oportunidades observáveis","Soluções como hipóteses"],"challenge":"Construa uma árvore simples para um resultado importante: escreva o outcome, oportunidades possíveis e perguntas que ainda precisam de evidência.","tip":"Mantenha as soluções no nível de hipótese até validar o problema.","skills":["Discovery","Estratégia"]},{"id":"m02a06","title":"Hipóteses de valor","objective":"Escrever e avaliar hipóteses sobre quem recebe valor, qual valor recebe e como o produto captura benefício sustentável.","content":["Value hypothesis","Risco de valor","Evidência necessária"],"challenge":"Escreva uma hipótese de valor para uma funcionalidade em discussão e indique qual observação poderia enfraquecê-la.","tip":"Diga o que faria você mudar de opinião; isso torna a hipótese testável.","skills":["Estratégia","Experimentação"]}]},{"id":"m03","title":"Discovery e pesquisa de mercado","focus":"Reduzir incerteza sobre usuários, mercado, alternativas e oportunidades.","outcome":"Planejar uma investigação de mercado e transformar fontes variadas em perguntas de produto.","lessons":[{"id":"m03a01","title":"Perguntas de pesquisa","objective":"Converter uma decisão de produto em perguntas investigáveis e priorizadas.","content":["Decisão que precisa ser tomada","Perguntas abertas","Risco de descoberta"],"challenge":"Escolha uma decisão pendente e escreva as três perguntas cuja resposta mais poderia alterar essa decisão.","tip":"Comece pela decisão que a pesquisa deve informar, não pelo método de pesquisa.","skills":["Discovery","Pesquisa"]},{"id":"m03a02","title":"Segmentação e contexto de uso","objective":"Definir segmentos por necessidades, comportamentos ou contexto, sem depender de perfis demográficos genéricos.","content":["Segmentos comportamentais","Contextos e tarefas","Acessibilidade e diversidade"],"challenge":"Descreva dois grupos que usam ou poderiam usar seu produto de maneiras diferentes e indique que evidência distingue cada grupo.","tip":"Uma segmentação útil ajuda a escolher quem ouvir e qual problema investigar.","skills":["Pesquisa","Entrevistas"]},{"id":"m03a03","title":"Landscape competitivo","objective":"Mapear concorrentes diretos, substitutos e processos alternativos relevantes para o cliente.","content":["Concorrência direta e indireta","Substitutos e status quo","Critérios de comparação"],"challenge":"Monte uma comparação de três alternativas usadas pelo mesmo cliente e registre o que ainda precisa ser verificado diretamente.","tip":"O concorrente pode ser uma rotina manual ou a decisão de não agir.","skills":["Pesquisa de mercado","Estratégia"]},{"id":"m03a04","title":"Desk research e triangulação","objective":"Combinar fontes públicas, dados internos e relatos de clientes com limites explícitos de confiança.","content":["Fontes primárias e secundárias","Data e cobertura da fonte","Triangulação"],"challenge":"Investigue uma hipótese de mercado usando duas fontes diferentes. Registre o que cada uma sustenta e o que não permite concluir.","tip":"Anote a data e o escopo de cada fonte para evitar tratar sinais como fatos universais.","skills":["Pesquisa de mercado","Pensamento crítico"]},{"id":"m03a05","title":"Tendências, tamanho e dinâmica","objective":"Investigar sinais de mudança de mercado sem confundir estimativas amplas com demanda validada.","content":["TAM, SAM e SOM como estimativas","Tendências e sinais fracos","Limites de extrapolação"],"challenge":"Prepare uma hipótese sobre uma mudança de mercado relevante e liste quais fontes independentes confirmariam ou enfraqueceriam essa leitura.","tip":"Estimativa de mercado ajuda a dimensionar perguntas; não prova disposição de uso ou compra.","skills":["Pesquisa de mercado","Estratégia"]},{"id":"m03a06","title":"Síntese de pesquisa de mercado","objective":"Resumir evidências, confiança e implicações de uma pesquisa para uma decisão concreta.","content":["Achados e evidências","Lacunas e viés de seleção","Implicações para Discovery"],"challenge":"Escreva um resumo de pesquisa com três achados, a evidência por trás deles e uma decisão que ainda não pode ser tomada.","tip":"Separe observação, interpretação e recomendação em frases distintas.","skills":["Comunicação","Pesquisa"]}]},{"id":"m04","title":"Entrevistas com clientes e síntese","focus":"Aprender com experiências reais sem conduzir o cliente à resposta desejada.","outcome":"Planejar, conduzir e sintetizar entrevistas orientadas a comportamentos e contexto.","lessons":[{"id":"m04a01","title":"Plano de entrevista","objective":"Planejar uma conversa que investigue comportamentos recentes e reduza uma incerteza específica.","content":["Objetivo da entrevista","Critérios de seleção","Roteiro flexível"],"challenge":"Crie um plano para uma entrevista: decisão em aberto, perfil de participante, contexto a investigar e riscos de viés.","tip":"Uma entrevista não precisa responder tudo; ela precisa melhorar uma decisão.","skills":["Entrevistas","Discovery"]},{"id":"m04a02","title":"Recrutamento e amostragem","objective":"Selecionar participantes que representem comportamentos relevantes, reconhecendo limites da amostra.","content":["Critérios de recrutamento","Amostra intencional","Consentimento e privacidade"],"challenge":"Defina critérios de inclusão e exclusão para ouvir clientes sobre um problema e indique quais vozes ainda ficariam ausentes.","tip":"Registre quem não conseguiu participar para enxergar lacunas da amostra.","skills":["Pesquisa","Ética"]},{"id":"m04a03","title":"Perguntas abertas e incidentes reais","objective":"Fazer perguntas que recuperem episódios recentes em vez de opiniões abstratas ou previsões.","content":["Perguntas abertas","Última ocorrência","Contexto e sequência de ações"],"challenge":"Reescreva cinco perguntas que você usaria hoje para evitar indução e obter exemplos concretos de uma experiência recente.","tip":"Pergunte o que aconteceu na última vez antes de perguntar o que a pessoa faria.","skills":["Entrevistas","Discovery"]},{"id":"m04a04","title":"Escuta e aprofundamento","objective":"Aprofundar respostas com curiosidade, sem defender uma solução nem completar a história pelo cliente.","content":["Silêncio produtivo","Perguntas de sondagem","Sinais verbais e contextuais"],"challenge":"Simule uma entrevista escrita: registre uma resposta provável e três perguntas de aprofundamento que não embutam uma solução.","tip":"Espere alguns segundos depois de uma resposta; o detalhe importante pode vir em seguida.","skills":["Entrevistas","Comunicação"]},{"id":"m04a05","title":"Notas e síntese de padrões","objective":"Organizar observações sem apagar contradições ou transformar casos isolados em regra.","content":["Notas factuais","Codificação temática","Casos divergentes"],"challenge":"Agrupe observações de entrevistas reais ou simuladas em temas e mantenha pelo menos um caso que contradiga o padrão dominante.","tip":"Preserve a frase ou o comportamento original ao lado da sua interpretação.","skills":["Pesquisa","Pensamento crítico"]},{"id":"m04a06","title":"Da evidência ao insight","objective":"Formular insights úteis que expliquem contexto, necessidade e consequência para o cliente.","content":["Evidência versus opinião","Necessidade latente","Implicação para o próximo passo"],"challenge":"Escreva dois insights a partir de evidências registradas e indique que nova observação poderia refutá-los.","tip":"Um insight é mais útil quando explica por que o comportamento faz sentido naquele contexto.","skills":["Discovery","Estratégia"]}]},{"id":"m05","title":"Problem framing, JTBD e oportunidades","focus":"Definir o problema com precisão antes de discutir funcionalidades.","outcome":"Enquadrar problemas em linguagem verificável e conectar necessidades a oportunidades.","lessons":[{"id":"m05a01","title":"Jobs to Be Done","objective":"Descrever o progresso que uma pessoa busca em uma situação, além da funcionalidade que pede.","content":["Job funcional, social e emocional","Situação e gatilho","Alternativas contratadas"],"challenge":"Escolha uma situação de cliente e descreva o progresso buscado, as circunstâncias e o que a pessoa usa hoje para avançar.","tip":"Use o formato como hipótese de entendimento; valide as palavras com clientes.","skills":["JTBD","Discovery"]},{"id":"m05a02","title":"Jornada e momentos críticos","objective":"Mapear etapas, objetivos e fricções em uma jornada real para localizar oportunidades.","content":["Etapas e transições","Momentos de verdade","Canais e bastidores"],"challenge":"Mapeie uma jornada de ponta a ponta e marque um momento em que a pessoa precisa improvisar ou pedir ajuda.","tip":"Inclua o que ocorre antes e depois da tela do seu produto.","skills":["Discovery","Experiência do cliente"]},{"id":"m05a03","title":"Frustrações, necessidades e contexto","objective":"Diferenciar uma frustração observada, uma necessidade subjacente e uma solução sugerida.","content":["Sinais e causas possíveis","Necessidades explícitas e implícitas","Contexto de uso"],"challenge":"Analise um pedido de funcionalidade e reescreva-o como situação, dificuldade observada e perguntas sobre a necessidade.","tip":"Trate a solução sugerida pelo cliente como dado sobre sua experiência, não como requisito fechado.","skills":["Problem framing","Entrevistas"]},{"id":"m05a04","title":"Causas e sistemas","objective":"Investigar relações entre sintomas, processos e restrições sem atribuir causa sem evidência.","content":["Causa provável e correlação","Processos e incentivos","Limites da análise causal"],"challenge":"Escolha um problema recorrente e desenhe uma cadeia de causas possíveis; sinalize quais elos são evidência e quais são hipótese.","tip":"Pergunte o que mantém o problema recorrente, não apenas quando ele aparece.","skills":["Problem framing","Pensamento sistêmico"]},{"id":"m05a05","title":"Problem statement","objective":"Redigir uma definição de problema que preserve o contexto e não antecipe a solução.","content":["Quem, situação e necessidade","Consequência para o cliente","Escopo e não objetivos"],"challenge":"Escreva duas versões de problem statement para uma oportunidade real e compare qual delas permite mais de um caminho de solução.","tip":"Se a frase já nomeia a tela ou a feature, investigue se o problema ficou estreito demais.","skills":["Product thinking","Discovery"]},{"id":"m05a06","title":"Mapa de oportunidades","objective":"Organizar necessidades e oportunidades por resultado, evidência e incerteza.","content":["Opportunity Solution Tree","Nível de evidência","Próxima pergunta de Discovery"],"challenge":"Construa um mapa com um outcome, oportunidades observadas e perguntas para testar antes de escolher uma solução.","tip":"Mostre o caminho da evidência até a oportunidade; não preencha lacunas com certeza inventada.","skills":["Discovery","Estratégia"]}]},{"id":"m06","title":"Priorização, roadmap e planejamento trimestral","focus":"Fazer escolhas explícitas considerando valor, risco, capacidade e dependências.","outcome":"Preparar um plano trimestral orientado a outcomes e revisável conforme novas evidências.","lessons":[{"id":"m06a01","title":"Do objetivo ao plano trimestral","objective":"Traduzir uma direção de produto em outcomes trimestrais claros e verificáveis.","content":["Objetivos e outcomes","Horizonte de 90 dias","Iniciativas como hipóteses"],"challenge":"Esboce uma proposta de foco para um trimestre e registre que comportamento ou métrica deveria mudar até o fim do ciclo.","tip":"Limite o número de outcomes para que cada um guie escolhas reais.","skills":["Planejamento trimestral","Estratégia"]},{"id":"m06a02","title":"Resultados, capacidade e foco","objective":"Avaliar capacidade real do time sem tratar estimativas como compromisso imutável.","content":["Capacidade e fluxo","Trabalho planejado versus não planejado","Margem para aprendizado"],"challenge":"Analise o histórico de um time e proponha como representar capacidade, interrupções e incerteza no plano trimestral.","tip":"Use dados de fluxo para discutir capacidade, não apenas velocidade média.","skills":["Planejamento","Delivery"]},{"id":"m06a03","title":"Dependências e sequenciamento","objective":"Mapear dependências e riscos que influenciam a sequência de iniciativas.","content":["Dependências técnicas e externas","Caminho crítico","Opções para reduzir bloqueios"],"challenge":"Desenhe dependências de uma iniciativa e identifique uma decisão antecipada que reduziria risco de atraso.","tip":"Diferencie dependência real de preferência por uma ordem específica.","skills":["Planejamento","Gestão de riscos"]},{"id":"m06a04","title":"Modelos de priorização e trade-offs","objective":"Usar critérios de priorização para explicitar decisões sem transformar uma pontuação em verdade objetiva.","content":["RICE e WSJF como apoio","Custo de atraso","Confiança e viés dos inputs"],"challenge":"Aplique um modelo de priorização a três opções e registre como o ranking mudaria se uma suposição de valor estivesse errada.","tip":"Discuta a qualidade dos dados antes de discutir casas decimais.","skills":["Priorização","Pensamento crítico"]},{"id":"m06a05","title":"Roadmap por outcomes","objective":"Comunicar direção, apostas e incertezas sem prometer datas que a evidência não sustenta.","content":["Now, next, later","Outcomes versus feature list","Confiança e condições de revisão"],"challenge":"Reformule um roadmap de funcionalidades em uma sequência de outcomes e indique que evidência revisaria cada aposta.","tip":"Apresente datas como compromissos apenas quando forem realmente compromissos.","skills":["Roadmap","Comunicação"]},{"id":"m06a06","title":"Revisão e adaptação do trimestre","objective":"Estabelecer uma cadência de acompanhamento que permita aprender e ajustar o plano.","content":["Checkpoints de outcome","Gatilhos para replanejar","Registro de decisões"],"challenge":"Defina perguntas para uma revisão quinzenal de um plano trimestral e critérios para continuar, ajustar ou interromper iniciativas.","tip":"Revisar um plano é uma prática de gestão, não um sinal automático de falha.","skills":["Planejamento","Ownership"]}]},{"id":"m07","title":"Backlog, histórias e critérios de aceite","focus":"Transformar oportunidades priorizadas em trabalho claro e verificável para o time.","outcome":"Escrever itens de backlog menores, testáveis e conectados a uma intenção de produto.","lessons":[{"id":"m07a01","title":"Backlog orientado a valor","objective":"Organizar o backlog por problemas e resultados, mantendo os itens prontos para decisão.","content":["Backlog como hipótese priorizada","Refinamento contínuo","Contexto de produto"],"challenge":"Revise um trecho do backlog e identifique itens sem problema, usuário ou resultado claramente descritos.","tip":"Backlog saudável é uma ferramenta para decidir o próximo trabalho, não um arquivo de tudo que já foi pedido.","skills":["Backlog","Product thinking"]},{"id":"m07a02","title":"Histórias e INVEST","objective":"Escrever histórias que expressem necessidade e permitam conversa entre produto, engenharia e QA.","content":["Como, quero, para","INVEST","Valor independente e negociável"],"challenge":"Escolha um item real e produza uma história inicial; depois identifique qual conversa ainda precisa acontecer antes do desenvolvimento.","tip":"A história convida a uma conversa; ela não substitui o contexto de negócio.","skills":["User stories","Colaboração"]},{"id":"m07a03","title":"Critérios de aceite","objective":"Definir resultados observáveis que permitem verificar o comportamento esperado e os limites da funcionalidade.","content":["Condições positivas e negativas","Regra de negócio","Critérios testáveis"],"challenge":"Escreva critérios de aceite para um fluxo real cobrindo caminho feliz, erro e restrição de negócio, sem prescrever implementação.","tip":"Prefira comportamento que possa ser observado a frases como funciona corretamente.","skills":["Acceptance criteria","QA"]},{"id":"m07a04","title":"BDD e exemplos","objective":"Usar exemplos concretos para tornar regras ambíguas discutíveis e testáveis.","content":["Given/When/Then","Exemplos e contraexemplos","Linguagem compartilhada"],"challenge":"Escolha uma regra de negócio ambígua e crie exemplos que revelem onde as interpretações do time podem divergir.","tip":"Um bom exemplo expõe uma decisão; não tente escrever todos os casos possíveis de uma vez.","skills":["BDD","Regras de negócio"]},{"id":"m07a05","title":"Decomposição e fatiamento","objective":"Dividir uma iniciativa em incrementos que permitam aprender e entregar valor verificável.","content":["Fatiamento vertical","Dependências e dados","Sequência de aprendizagem"],"challenge":"Pegue uma iniciativa ampla e proponha cortes verticais; explique que hipótese cada corte permite verificar.","tip":"Divida pelo comportamento completo de um usuário, não apenas por camada técnica.","skills":["Backlog","MVP"]},{"id":"m07a06","title":"Refinement e pronto para iniciar","objective":"Facilitar uma conversa de refinement que revele incertezas e reduza retrabalho.","content":["Contexto suficiente","Dependências e critérios","Definition of Ready como acordo"],"challenge":"Desenhe uma pauta de refinement para um item complexo e liste as perguntas que impediriam um início responsável.","tip":"Prontidão depende do risco e do contexto; evite checklists que escondem incerteza.","skills":["Facilitação","Delivery"]}]},{"id":"m08","title":"MVP e experimentação","focus":"Testar riscos de produto com o menor experimento capaz de informar uma decisão.","outcome":"Definir um MVP e um experimento com hipótese, evidência, métrica e decisão seguinte.","lessons":[{"id":"m08a01","title":"MVP como aprendizado","objective":"Diferenciar um MVP de uma versão incompleta e explicar qual incerteza ele deve reduzir.","content":["Minimum Viable Product","Valor mínimo testável","Custo de aprendizagem"],"challenge":"Proponha um MVP para uma oportunidade e indique qual cliente conseguiria experimentar e que decisão o resultado informaria.","tip":"MVP é o menor caminho para aprendizado útil, não necessariamente o menor código.","skills":["MVP","Experimentação"]},{"id":"m08a02","title":"Risco e suposições","objective":"Identificar riscos de valor, usabilidade, viabilidade e negócio antes de investir em implementação.","content":["Assumption mapping","Risco e confiança","Experimentos de baixo custo"],"challenge":"Liste as suposições de uma ideia e escolha qual pode causar maior dano se estiver errada.","tip":"Teste primeiro a suposição mais arriscada, não a mais fácil de confirmar.","skills":["Experimentação","Gestão de riscos"]},{"id":"m08a03","title":"Desenho de experimento","objective":"Definir hipótese, população, método, duração e critério de decisão de um experimento.","content":["Hipótese falsificável","Variável e evidência","Limites de interpretação"],"challenge":"Escreva um plano de experimento que indique o que faria a equipe seguir, ajustar ou parar, sem escolher a solução pelo usuário.","tip":"Defina a regra de decisão antes de olhar os resultados.","skills":["Experimentação","Métricas"]},{"id":"m08a04","title":"Protótipos e testes de conceito","objective":"Escolher protótipos adequados à pergunta de pesquisa sem criar falsa confiança em intenção declarada.","content":["Fidelidade do protótipo","Tarefas e observação","Comportamento versus opinião"],"challenge":"Prepare uma tarefa de teste para um protótipo e registre que comportamento observável seria mais informativo que uma nota de satisfação.","tip":"Peça à pessoa para realizar uma tarefa; explique menos e observe mais.","skills":["UX research","MVP"]},{"id":"m08a05","title":"Métricas e sinais do experimento","objective":"Selecionar indicadores que representem aprendizado e comportamento sem confundir correlação com causalidade.","content":["Métrica primária e guardrails","Eventos e denominadores","Sinais qualitativos e quantitativos"],"challenge":"Escolha uma métrica primária e dois guardrails para um experimento; justifique que comportamento cada indicador representa.","tip":"Defina denominador, janela de tempo e segmento antes de interpretar a taxa.","skills":["Métricas","Experimentação"]},{"id":"m08a06","title":"Iterar, interromper ou escalar","objective":"Tomar uma decisão após experimento e registrar o que foi aprendido, inclusive resultado inconclusivo.","content":["Decisões pós-teste","Critérios de escala","Aprendizado acumulado"],"challenge":"Analise um cenário de experimento hipotético e escreva quais evidências seriam suficientes para iterar, parar ou escalar, além do que continuaria incerto.","tip":"Inconclusivo também é um resultado; decida qual próximo teste realmente vale o custo.","skills":["Ownership","Experimentação"]}]},{"id":"m09","title":"Ownership, delivery e colaboração","focus":"Assumir a direção do produto enquanto o time decide junto como entregar.","outcome":"Conduzir decisões e colaboração contínua entre clientes, negócio, engenharia e operações.","lessons":[{"id":"m09a01","title":"Ownership de ponta a ponta","objective":"Assumir responsabilidade pelo resultado desde o entendimento do problema até a avaliação após a entrega.","content":["Ciclo de produto","Responsabilidade compartilhada","Feedback pós-release"],"challenge":"Escolha uma iniciativa e identifique as responsabilidades de produto antes, durante e depois do release que hoje ficam sem dono.","tip":"Ownership inclui acompanhar consequências, não apenas aprovar requisitos.","skills":["Ownership","Delivery"]},{"id":"m09a02","title":"Decisões e autonomia do time","objective":"Criar acordos claros sobre quais decisões o time toma com autonomia e quando precisa alinhar com stakeholders.","content":["Decision rights","Guardrails de negócio","Registro e revisão de decisão"],"challenge":"Defina acordos de decisão para um time: escolha uma decisão autônoma, uma compartilhada e uma que exige validação executiva.","tip":"Autonomia cresce com contexto, limites explícitos e retorno rápido.","skills":["Ownership","Liderança"]},{"id":"m09a03","title":"Parceria com engenharia e QA","objective":"Colaborar com Tech Lead, desenvolvimento e QA para equilibrar valor, risco técnico e qualidade.","content":["Dual-track collaboration","Risco técnico e funcional","Estratégia de qualidade"],"challenge":"Prepare uma conversa sobre uma iniciativa que tenha risco técnico ou de qualidade e liste as perguntas a levar ao Tech Lead e ao QA.","tip":"Convide engenharia e QA para a descoberta antes de fechar escopo.","skills":["Colaboração","Qualidade"]},{"id":"m09a04","title":"Scrum, Kanban e fluxo de produto","objective":"Escolher práticas de trabalho coerentes com o tipo de demanda e tornar bloqueios visíveis.","content":["Cadência Scrum","Fluxo Kanban","WIP e políticas explícitas"],"challenge":"Descreva o fluxo atual de uma equipe e identifique um ponto em que limite de WIP ou política explícita ajudaria a revelar gargalo.","tip":"Mude uma política por vez e observe como o fluxo responde.","skills":["Agilidade","Delivery"]},{"id":"m09a05","title":"Riscos, incidentes e dependências","objective":"Tratar riscos e incidentes com clareza, priorizando impacto ao cliente e aprendizagem operacional.","content":["Risco e severidade","Gestão de incidentes","Dependências externas"],"challenge":"Analise um incidente ou bloqueio recente e registre impacto ao cliente, decisão tomada, comunicação necessária e prevenção a avaliar.","tip":"Em incidentes, compartilhe fatos confirmados e próxima atualização antes de especular sobre causa.","skills":["Gestão de riscos","Ownership"]},{"id":"m09a06","title":"Release, adoção e feedback","objective":"Planejar lançamento, adoção e coleta de feedback como parte do trabalho de produto.","content":["Release readiness","Rollout e reversão","Adoção e suporte"],"challenge":"Monte um plano pós-release para uma funcionalidade: público, comunicação, suporte, métrica inicial e condição de reversão.","tip":"Um release não termina quando o deploy termina.","skills":["Delivery","Métricas"]}]},{"id":"m10","title":"Métricas, KPIs e product analytics","focus":"Escolher sinais que informem decisões e acompanhem resultados de produto.","outcome":"Definir KPIs, eventos e rituais de leitura que apoiem decisões em vez de apenas reportar volume.","lessons":[{"id":"m10a01","title":"North Star e valor contínuo","objective":"Escolher uma métrica central que represente valor recorrente para clientes e seja influenciável pelo produto.","content":["North Star Metric","Valor entregue e frequência","Métricas de suporte"],"challenge":"Proponha uma métrica central para um produto e explique que comportamento do cliente ela representa e quais riscos pode esconder.","tip":"Uma métrica central precisa de métricas de saúde ao redor.","skills":["KPIs","Estratégia"]},{"id":"m10a02","title":"Input, output e outcome","objective":"Separar atividades, entregas e resultados para interpretar corretamente o progresso.","content":["Inputs e outputs","Outcomes","Cadeia de indicadores"],"challenge":"Classifique dez indicadores usados por uma equipe e explique quais orientariam decisões de produto e quais descrevem esforço ou entrega.","tip":"Indicadores de atividade podem ajudar a gerir o processo, mas não provam valor ao cliente.","skills":["KPIs","Product analytics"]},{"id":"m10a03","title":"Leading e lagging indicators","objective":"Combinar sinais antecedentes e tardios para acompanhar mudança com contexto.","content":["Leading indicators","Lagging indicators","Janelas e sazonalidade"],"challenge":"Escolha uma iniciativa e proponha um indicador antecedente e um tardio; registre que janela de observação seria razoável.","tip":"Não substitua resultado de longo prazo por um proxy sem validar a relação.","skills":["Métricas","Experimentação"]},{"id":"m10a04","title":"Funil, cohort e retenção","objective":"Usar funis e coortes para localizar fricção e entender permanência de valor.","content":["Conversão por etapa","Cohorts","Retenção por comportamento"],"challenge":"Desenhe um funil de um fluxo importante e defina segmentos ou coortes que poderiam revelar experiências diferentes.","tip":"Use nomes de eventos que descrevam ações reais e verifique a instrumentação antes da análise.","skills":["Analytics","Experiência do cliente"]},{"id":"m10a05","title":"Instrumentação e qualidade de dados","objective":"Especificar eventos e propriedades para que os dados representem comportamentos confiáveis.","content":["Taxonomia de eventos","Propriedades e identidade","Privacidade e validação"],"challenge":"Escreva uma especificação de eventos para uma jornada e liste riscos de duplicidade, ausência ou coleta excessiva.","tip":"Colete só o que a decisão precisa; alinhe privacidade e retenção com as regras da empresa.","skills":["Analytics","Ética"]},{"id":"m10a06","title":"Do KPI à decisão","objective":"Interpretar variações de métricas e transformar uma leitura em decisão ou próxima investigação.","content":["Variação e baseline","Segmentação e explicações alternativas","Decision log"],"challenge":"Escolha um KPI e prepare um comentário de análise que separe mudança observada, hipóteses explicativas e próximo passo.","tip":"Não declare causa a partir de uma mudança isolada sem desenho que sustente causalidade.","skills":["KPIs","Pensamento crítico"]}]},{"id":"m11","title":"Comunicação, relatórios e influência","focus":"Ajudar públicos diferentes a entender contexto, progresso, escolhas e próximos passos.","outcome":"Produzir comunicação de produto concisa, verificável e adequada a cada público.","lessons":[{"id":"m11a01","title":"Narrativa para públicos diferentes","objective":"Adaptar a mensagem sem mudar os fatos conforme a necessidade de cada público.","content":["Audiência e decisão","Contexto e síntese","Linguagem sem jargão"],"challenge":"Explique a mesma iniciativa em versões para cliente, engenharia e diretoria; registre qual decisão cada versão precisa viabilizar.","tip":"Comece pela pergunta da audiência, não pelo histórico completo do projeto.","skills":["Comunicação","Stakeholder management"]},{"id":"m11a02","title":"Relatório de progresso orientado a resultado","objective":"Comunicar resultados, riscos e próximos passos com transparência sobre o que se sabe e o que não se sabe.","content":["Outcome versus status de tarefa","Riscos e bloqueios","Próxima decisão"],"challenge":"Escreva um relatório semanal de uma iniciativa usando fatos, impacto, risco e decisão necessária, sem inventar percentuais de progresso.","tip":"Dê uma data para a próxima atualização quando houver incerteza relevante.","skills":["Relatórios","Delivery"]},{"id":"m11a03","title":"Dashboard e leitura executiva","objective":"Organizar indicadores e contexto em uma visão que ajude liderança a decidir.","content":["Hierarquia de métricas","Tendência e contexto","Anotações de eventos"],"challenge":"Desenhe um dashboard executivo com até cinco sinais e explique que decisão cada um apoiaria.","tip":"Poucos indicadores com interpretação explícita valem mais que uma coleção de gráficos.","skills":["KPIs","Comunicação"]},{"id":"m11a04","title":"Alinhamento e negociação","objective":"Negociar prioridades usando interesses, evidências, limites e opções.","content":["Interesse versus posição","Opções e trade-offs","Acordos revisáveis"],"challenge":"Prepare uma conversa de negociação sobre duas prioridades concorrentes e liste interesses, limites e alternativas possíveis.","tip":"Torne o conflito explícito e negocie a necessidade antes de aceitar uma solução.","skills":["Influência","Priorização"]},{"id":"m11a05","title":"Conflito, feedback e conversas difíceis","objective":"Conduzir conversas respeitosas sobre divergência, desempenho de produto ou impacto ao cliente.","content":["Observação e interpretação","Escuta ativa","Pedido e acordo"],"challenge":"Escreva como abriria uma conversa difícil sobre uma decisão de produto, separando fatos observáveis de julgamentos.","tip":"Descreva o impacto e convide a outra pessoa a completar o contexto.","skills":["Comunicação","Liderança"]},{"id":"m11a06","title":"Apresentação executiva de produto","objective":"Apresentar problema, evidência, escolha, resultado e risco em uma narrativa concisa.","content":["Estrutura problema-evidência-decisão","Trade-offs","Pedido claro à liderança"],"challenge":"Crie o roteiro de uma apresentação de cinco minutos sobre uma iniciativa real e termine com a decisão que precisa do público.","tip":"Uma apresentação executiva termina com uma decisão ou pedido explícito.","skills":["Comunicação","Estratégia"]}]},{"id":"m12","title":"IA em Product Management e projeto final","focus":"Usar IA como apoio responsável e integrar os aprendizados em um caso de produto.","outcome":"Demonstrar julgamento de produto ao usar IA, revisar resultados e apresentar um plano de evolução.","lessons":[{"id":"m12a01","title":"Panorama de IA para produto","objective":"Identificar oportunidades de IA e distinguir um problema adequado de uma solução motivada apenas pela tecnologia.","content":["IA tradicional e generativa","Valor e adequação do problema","Custo e risco operacional"],"challenge":"Avalie um problema de cliente e compare uma solução com IA a uma alternativa sem IA, registrando as evidências necessárias para escolher.","tip":"Comece pelo trabalho do usuário; só então avalie se IA melhora o resultado.","skills":["IA em produto","Estratégia"]},{"id":"m12a02","title":"Casos de uso e riscos de IA","objective":"Mapear usuários, benefício, falhas possíveis e controles para um caso de uso com IA.","content":["Taxonomia de casos de uso","Erro, viés e supervisão","Human-in-the-loop"],"challenge":"Desenhe um mapa de riscos de um caso de uso de IA: quem pode ser afetado, que falha importa e como seria detectada.","tip":"Avalie o custo de um erro para cada usuário, não apenas a taxa média de acerto.","skills":["IA em produto","Gestão de riscos"]},{"id":"m12a03","title":"Prompts, avaliação e guardrails","objective":"Projetar instruções e critérios de avaliação para uma tarefa de IA sem confiar em uma resposta isolada.","content":["Contexto e restrições no prompt","Dataset de avaliação","Guardrails e revisão humana"],"challenge":"Escreva um prompt para apoiar uma tarefa real de PO e defina exemplos de saída aceitável, inadequada e ambígua.","tip":"Teste variações e casos de borda; uma demonstração feliz não é avaliação suficiente.","skills":["IA em produto","Experimentação"]},{"id":"m12a04","title":"IA no fluxo de Discovery e Delivery","objective":"Escolher tarefas do ciclo de produto que podem ser aceleradas por IA mantendo validação humana e rastreabilidade.","content":["Síntese assistida","Documentação e análise","Privacidade e origem do dado"],"challenge":"Escolha uma atividade de Discovery ou Delivery para apoiar com IA e proponha um fluxo que preserve fonte, revisão e responsabilidade.","tip":"Não envie dados de clientes ou da empresa para uma ferramenta sem autorização e política claras.","skills":["IA em produto","Discovery"]},{"id":"m12a05","title":"Ownership de produto com IA","objective":"Definir quem responde por qualidade, monitoramento, atualização e impacto de uma funcionalidade com IA.","content":["Ciclo de vida do modelo","Monitoramento e degradação","Responsabilidade e rollback"],"challenge":"Esboce um modelo de ownership para uma feature com IA, incluindo métricas de qualidade, pessoa responsável e condição de pausa.","tip":"Produto com IA precisa de cuidado após o lançamento, pois dados e comportamento mudam.","skills":["Ownership","IA em produto"]},{"id":"m12a06","title":"Capstone e plano de 90 dias","objective":"Integrar Discovery, estratégia, MVP, métricas, ownership e comunicação em uma proposta de produto revisável.","content":["Case de produto","Portfólio de evidências","Próximo ciclo de desenvolvimento"],"challenge":"Apresente um caso de produto com problema, pesquisa, hipótese, MVP, plano trimestral, KPIs, riscos, ownership e uso responsável de IA. Termine com seu plano de 90 dias.","tip":"Mostre as decisões e as incertezas; um caso maduro não precisa fingir que tudo está comprovado.","skills":["Product leadership","Product management","IA em produto"]}]}],"practiceAreas":[{"id":"discovery","title":"Discovery","subtitle":"Perguntas, oportunidades e evidências","prompt":"Qual decisão de produto você precisa informar? Que incerteza sobre cliente ou contexto pode mudar essa decisão?","related":["m03","m04","m05"]},{"id":"interviews","title":"Entrevistas com clientes","subtitle":"Plano, roteiro, observações e síntese","prompt":"Registre a pergunta da entrevista, perfil do participante, contexto investigado, observações factuais e aprendizados ainda incertos.","related":["m04","m05"]},{"id":"mvp","title":"MVP e experimentação","subtitle":"Hipótese, teste e regra de decisão","prompt":"Que risco você quer reduzir? Qual o menor experimento que informa uma decisão e o que faria você seguir, ajustar ou parar?","related":["m08"]},{"id":"quarterly","title":"Planejamento trimestral","subtitle":"Outcomes, capacidade, dependências e apostas","prompt":"Registre outcomes do trimestre, iniciativas como hipóteses, capacidade conhecida, dependências e gatilhos de revisão.","related":["m06","m09"]},{"id":"market","title":"Pesquisa de mercado","subtitle":"Alternativas, tendências e limites de evidência","prompt":"Mapeie segmentos, concorrentes, substitutos, fontes, datas, sinais e pontos que continuam sendo hipótese.","related":["m03","m05"]},{"id":"kpis","title":"KPIs e product analytics","subtitle":"Sinais, eventos e decisões","prompt":"Defina o outcome, a métrica, o evento, o segmento, a janela de observação e a decisão que o sinal pode apoiar.","related":["m10","m08"]},{"id":"reports","title":"Relatórios de produto","subtitle":"Evidência, risco e pedido de decisão","prompt":"Conte o que mudou, qual evidência sustenta a leitura, o que segue incerto, qual risco existe e que decisão é necessária.","related":["m11","m10"]},{"id":"ownership","title":"Ownership","subtitle":"Decisões, acordos e acompanhamento pós-release","prompt":"Registre quem decide, guardrails, feedback pós-release, critérios de qualidade e responsabilidade por resultados.","related":["m01","m09"]},{"id":"ai","title":"IA em Product Management","subtitle":"Valor, avaliação, riscos e supervisão","prompt":"Descreva o trabalho do usuário, benefício esperado, alternativa sem IA, falhas relevantes, avaliação e supervisão humana.","related":["m12","m08"]}],"competencies":["Product thinking","Discovery","Pesquisa de mercado","Entrevistas","Problem framing","Estratégia","Priorização","Planejamento trimestral","User stories e critérios","MVP e experimentação","Ownership","Delivery ágil","KPIs e analytics","Comunicação e relatórios","IA em Product Management"]};</script>
+  <script>window.JOURNEY_LOCAL_ONLY=true;window.JOURNEY_STORAGE_KEY="jornada-po-public-demo-v1";window.JOURNEY_DEMO_STATE={"schema":1,"activeLessonId":"m01a04","activePracticeId":"discovery","lessons":{"m01a01":{"status":"completed","updatedAt":"2026-12-08T12:00:00.000Z","completedAt":"2026-12-08T12:00:00.000Z"},"m01a02":{"status":"completed","updatedAt":"2026-12-10T12:00:00.000Z","completedAt":"2026-12-10T12:00:00.000Z"},"m01a03":{"status":"in_progress","updatedAt":"2026-12-12T12:00:00.000Z"}},"practices":{"discovery":{"status":"in_progress","context":"Exemplo fictício: uma equipe quer entender onde clientes encontram dificuldade ao iniciar um cadastro.","evidence":"Dados sintéticos para demonstrar os campos; nenhum cliente ou resultado real está representado.","decision":"Investigar a experiência antes de escolher uma alteração na interface.","next":"Preparar uma conversa aberta e definir que evidências ajudariam a revisar a hipótese.","updatedAt":"2026-12-12T12:00:00.000Z"}},"lastUpdatedAt":"2026-12-12T12:00:00.000Z"};</script>
+  <script type="module">const data = window.JOURNEY_DATA;
+const modules = data.modules;
+const practiceAreas = data.practiceAreas;
+const competencies = data.competencies;
+const lessons = modules.flatMap((module, moduleIndex) => module.lessons.map((item, lessonIndex) => Object.assign({}, item, { module, moduleIndex, lessonIndex })));
+const STORE_KEY = window.JOURNEY_STORAGE_KEY || "jornada-po-public-demo-v1";
+const firstLessonId = lessons[0].id;
+let state = { schema: 1, activeLessonId: firstLessonId, activePracticeId: practiceAreas[0].id, lessons: {}, practices: {}, lastUpdatedAt: null };
+let currentView = "overview";
+let saveTimer = 0;
+let toastTimer = 0;
+let apiAvailable = false;
+
+function esc(value) {
+  return String(value == null ? "" : value).replace(/[&<>"']/g, function (char) {
+    return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[char];
+  });
+}
+function flat(value) { return String(value || "").replace(/\s+/g, " ").trim(); }
+function lessonRecord(id) {
+  return Object.assign({ status: "not_started", answer: "", review: "", reflection: "", reviewRequestedAt: null, reviewReceivedAt: null, completedAt: null, updatedAt: null }, state.lessons[id] || {});
+}
+function practiceRecord(id) {
+  return Object.assign({ status: "not_started", context: "", evidence: "", decision: "", next: "", updatedAt: null }, state.practices[id] || {});
+}
+function doneCount() { return lessons.filter(function (item) { return lessonRecord(item.id).status === "completed"; }).length; }
+function touchedCount() {
+  return lessons.filter(function (item) {
+    var record = lessonRecord(item.id);
+    return record.status !== "not_started" || record.answer || record.review || record.reflection;
+  }).length;
+}
+function percent() { return Math.round(doneCount() / lessons.length * 100); }
+function findLesson(id) { return lessons.find(function (item) { return item.id === id; }) || lessons[0]; }
+function nextLesson(id) {
+  var index = lessons.findIndex(function (item) { return item.id === id; });
+  return lessons[index + 1] || null;
+}
+function focusLesson() {
+  var active = findLesson(state.activeLessonId);
+  if (lessonRecord(active.id).status !== "completed") return active;
+  return lessons.find(function (item) { return lessonRecord(item.id).status !== "completed"; }) || lessons[lessons.length - 1];
+}
+function dateLabel(value) {
+  if (!value) return "—";
+  return new Intl.DateTimeFormat("pt-BR", { day: "2-digit", month: "short", year: "numeric" }).format(new Date(value));
+}
+function statusLabel(status) {
+  return ({ not_started: "Não iniciada", in_progress: "Em andamento", completed: "Concluída", review_requested: "Revisão solicitada" })[status] || "Não iniciada";
+}
+function moduleDone(module) {
+  return module.lessons.filter(function (item) { return lessonRecord(item.id).status === "completed"; }).length;
+}
+function setSaveLabel(label, kind) {
+  var node = document.querySelector("#save-state");
+  if (!node) return;
+  node.innerHTML = '<span class="save-dot"></span><span>' + esc(label) + "</span>";
+  node.querySelector(".save-dot").style.background = kind === "error" ? "#dd6c6c" : kind === "pending" ? "#e4a441" : "#32b583";
+}
+function showToast(message) {
+  var node = document.querySelector("#toast");
+  node.textContent = message;
+  node.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(function () { node.classList.remove("show"); }, 2700);
+}
+function persistLocal() {
+  try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch (error) { setSaveLabel("Armazenamento local indisponível", "error"); }
+}
+function scheduleSave() {
+  state.lastUpdatedAt = new Date().toISOString();
+  persistLocal();
+  setSaveLabel("Salvando alterações…", "pending");
+  clearTimeout(saveTimer);
+  saveTimer = setTimeout(saveRemote, 650);
+  updateProgressRail();
+}
+async function saveRemote() {
+  if (window.JOURNEY_LOCAL_ONLY) {
+    apiAvailable = true;
+    setSaveLabel("Salvo neste navegador", "ok");
+    return;
+  }
+  try {
+    var response = await fetch("/api/state", {
+      method: "PUT", credentials: "same-origin",
+      headers: { "content-type": "application/json" }, body: JSON.stringify(state),
+    });
+    if (!response.ok) throw new Error("save-" + response.status);
+    var result = await response.json();
+    apiAvailable = true;
+    setSaveLabel(result.preview ? "Salvo neste preview local" : "Salvo na sua conta", "ok");
+  } catch (error) {
+    apiAvailable = false;
+    setSaveLabel("Backup local salvo", "error");
+  }
+}
+function setState(next) {
+  state = next;
+  state.schema = 1;
+  if (!state.lessons) state.lessons = {};
+  if (!state.practices) state.practices = {};
+  if (!lessons.some(function (item) { return item.id === state.activeLessonId; })) state.activeLessonId = firstLessonId;
+  if (!practiceAreas.some(function (item) { return item.id === state.activePracticeId; })) state.activePracticeId = practiceAreas[0].id;
+}
+async function loadState() {
+  var local = null;
+  try { local = JSON.parse(localStorage.getItem(STORE_KEY) || "null"); } catch (error) { local = null; }
+  if (window.JOURNEY_LOCAL_ONLY) {
+    if (local && local.schema === 1) setState(local);
+    else if (window.JOURNEY_DEMO_STATE) setState(window.JOURNEY_DEMO_STATE);
+    persistLocal();
+    apiAvailable = true;
+    setSaveLabel("Demonstração salva neste navegador", "ok");
+    return;
+  }
+  try {
+    var response = await fetch("/api/state", { credentials: "same-origin", cache: "no-store" });
+    if (response.ok) {
+      apiAvailable = true;
+      var payload = await response.json();
+      var remote = payload.state;
+      if (remote && remote.schema === 1) {
+        if (local && local.schema === 1 && Date.parse(local.lastUpdatedAt || 0) > Date.parse(remote.lastUpdatedAt || 0)) {
+          setState(local);
+          await saveRemote();
+        } else {
+          setState(remote);
+          persistLocal();
+        }
+      } else if (local && local.schema === 1) {
+        setState(local);
+        await saveRemote();
+      }
+      setSaveLabel(payload.preview ? "Salvo neste preview local" : "Salvo na sua conta", "ok");
+      return;
+    }
+  } catch (error) { apiAvailable = false; }
+  if (local && local.schema === 1) setState(local);
+  setSaveLabel(apiAvailable ? "Salvo na sua conta" : "Backup local salvo", apiAvailable ? "ok" : "error");
+}
+function updateProgressRail() {
+  var done = doneCount();
+  var label = document.querySelector("#side-progress-label");
+  var bar = document.querySelector("#side-progress-bar");
+  var pct = document.querySelector("#side-progress-percent");
+  if (label) label.textContent = done + " de " + lessons.length + " aulas concluídas";
+  if (bar) bar.style.width = percent() + "%";
+  if (pct) pct.textContent = percent() + "% da trilha concluída";
+}
+function switchView(name) {
+  currentView = name;
+  document.querySelectorAll(".view").forEach(function (element) { element.classList.remove("active"); });
+  var target = document.querySelector("#view-" + name);
+  if (target) target.classList.add("active");
+  document.querySelectorAll(".nav button").forEach(function (button) {
+    button.classList.toggle("active", button.dataset.view === name || (name === "lesson" && button.dataset.view === "curriculum"));
+  });
+  window.scrollTo({ top: 0, behavior: "smooth" });
+  render();
+}
+function intro(eyebrow, title, text, action) {
+  return '<div class="page-intro"><div><div class="eyebrow">' + eyebrow + '</div><h1>' + title + "</h1><p>" + text + "</p></div>" + (action || "") + "</div>";
+}
+function moduleCard(module, index) {
+  var done = moduleDone(module);
+  var current = module.lessons.some(function (item) { return item.id === focusLesson().id; });
+  return '<article class="card module-card ' + (current ? "current" : "") + '"><div class="module-top"><div><div class="module-number">Mês ' + String(index + 1).padStart(2, "0") + "</div><h3>" + esc(module.title) + '</h3></div><span class="month-chip">' + done + "/6</span></div><p>" + esc(module.focus) + '</p><div class="progress-track" aria-label="' + done + ' de 6 aulas concluídas"><span style="width:' + (done / 6 * 100) + '%"></span></div><div class="module-foot"><span>' + (current ? "Aula atual neste módulo" : done + " de 6 concluídas") + '</span><button class="button small subtle" data-module="' + module.id + '" type="button">Abrir módulo</button></div></article>';
+}
+function renderOverview() {
+  var active = focusLesson();
+  var following = nextLesson(active.id);
+  var record = lessonRecord(active.id);
+  var month = active.moduleIndex + 1;
+  var practiceCount = Object.keys(state.practices).filter(function (id) {
+    var entry = practiceRecord(id);
+    return flat(entry.context + entry.evidence + entry.decision + entry.next);
+  }).length;
+  var nextCard = following
+    ? '<h3>' + esc(following.title) + '</h3><p>' + esc(following.objective) + '</p><button class="button small" type="button" data-open-lesson="' + following.id + '">Ver prévia</button>'
+    : '<h3>Trilha concluída</h3><p>Você chegou ao final das 72 aulas. Revise seu capstone e o plano de 90 dias.</p>';
+  document.querySelector("#view-overview").innerHTML =
+    intro("Sua jornada", "Olá, Gabriel.", "Uma trilha prática para desenvolver repertório de Product Owner e aplicar cada conceito em situações reais. Avance no seu ritmo.") +
+    '<section class="card hero-card" aria-label="Progresso da mentoria"><div><div class="eyebrow">Mentoria de 12 meses · 72 aulas</div><h2>Clareza de produto se constrói na prática.</h2><p>' + touchedCount() + ' aulas já têm algum registro. Seus desafios, decisões e revisões ficam organizados para você retomar e evoluir ao longo da mentoria.</p></div><div class="hero-side"><div class="ring" style="--progress:' + percent() + '%"><strong>' + percent() + '%</strong></div><small>' + doneCount() + ' de 72 aulas concluídas</small></div></section>' +
+    '<div class="grid stats" aria-label="Indicadores da jornada">' +
+    '<article class="card stat-card"><div class="stat-icon">✓</div><div><div class="stat-value">' + doneCount() + '</div><div class="stat-label">Aulas concluídas</div></div></article>' +
+    '<article class="card stat-card"><div class="stat-icon">✎</div><div><div class="stat-value">' + touchedCount() + '</div><div class="stat-label">Aulas com registro</div></div></article>' +
+    '<article class="card stat-card"><div class="stat-icon">◫</div><div><div class="stat-value">' + modules.filter(function (item) { return moduleDone(item) > 0; }).length + "/12</div><div class="stat-label">Módulos iniciados</div></div></article>' +
+    '<article class="card stat-card"><div class="stat-icon">✳</div><div><div class="stat-value">' + practiceCount + "/9</div><div class="stat-label">Áreas práticas registradas</div></div></article></div>' +
+    '<div class="section-head"><div><div class="eyebrow">Aula em foco</div><h2>Retome de onde parou</h2><p>A aula atual fica destacada; a próxima aparece como prévia.</p></div></div>' +
+    '<div class="grid focus-grid"><article class="card focus-card"><span class="focus-tag">Módulo ' + String(month).padStart(2, "0") + " · Aula " + String(active.lessonIndex + 1).padStart(2, "0") + " · " + statusLabel(record.status) + '</span><h3>' + esc(active.title) + '</h3><p>' + esc(active.objective) + '</p><div class="focus-meta">' + active.skills.map(function (skill) { return '<span class="chip">' + esc(skill) + "</span>"; }).join("") + '</div><button class="button primary" type="button" data-open-lesson="' + active.id + '">Abrir aula atual</button></article>' +
+    '<article class="card focus-card next-card"><span class="focus-tag">Prévia da próxima aula</span>' + nextCard + "</article></div>" +
+    '<div class="section-head"><div><div class="eyebrow">Visão da trilha</div><h2>12 módulos · 6 aulas por módulo</h2><p>Cada módulo representa um mês da jornada, sem calendário fixo.</p></div><button class="button small" type="button" data-view="curriculum">Ver todas as aulas</button></div>' +
+    '<div class="grid module-grid">' + modules.map(moduleCard).join("") + "</div>";
+}
+function statusOptions(value) {
+  var options = [["not_started", "Não iniciada"], ["in_progress", "Em andamento"], ["completed", "Concluída"], ["review_requested", "Revisão solicitada"]];
+  return options.map(function (item) { return '<option value="' + item[0] + '" ' + (value === item[0] ? "selected" : "") + ">" + item[1] + "</option>"; }).join("");
+}
+function renderLesson() {
+  var item = findLesson(state.activeLessonId);
+  var following = nextLesson(item.id);
+  var record = lessonRecord(item.id);
+  var nextModule = following && following.module.id !== item.module.id;
+  var preview = following
+    ? '<h3 style="margin-top:10px">' + esc(following.title) + '</h3><p>' + esc(following.objective) + "</p>" + (nextModule ? '<span class="chip">Próximo módulo: ' + esc(following.module.title) + "</span>" : "")
+    : '<h3 style="margin-top:10px">Última aula da trilha</h3><p>Consolide o capstone e seu plano de 90 dias.</p>';
+  var reviewStatus = record.reviewReceivedAt ? "Parecer registrado em " + dateLabel(record.reviewReceivedAt) : record.reviewRequestedAt ? "Pedido preparado; parecer aguardando registro." : "A revisão ainda não foi solicitada.";
+  document.querySelector("#view-lesson").innerHTML =
+    intro("MÊS " + String(item.moduleIndex + 1).padStart(2, "0") + " · AULA " + String(item.lessonIndex + 1).padStart(2, "0"), esc(item.title), esc(item.module.title), '<button class="button small" type="button" data-view="curriculum">Voltar à trilha</button>') +
+    '<div class="lesson-layout"><div class="lesson-main"><article class="card"><span class="pill">' + statusLabel(record.status) + '</span><h2 style="margin-top:13px">Objetivo da aula</h2><p class="objective">' + esc(item.objective) + '</p><div class="separator"></div><h3>Conteúdos trabalhados</h3><ul class="content-list">' + item.content.map(function (line) { return "<li>" + esc(line) + "</li>"; }).join("") + '</ul><div class="focus-meta" style="margin-top:18px">' + item.skills.map(function (skill) { return '<span class="chip">' + esc(skill) + "</span>"; }).join("") + "</div></article>" +
+    '<article class="card challenge"><div class="eyebrow">Desafio prático · sem solução pronta</div><h3 style="margin-top:8px">Traga para o seu contexto</h3><p>' + esc(item.challenge) + "</p></article>" +
+    '<article class="card form-card"><div class="form-head"><div><h3>Sua resposta e reflexão</h3><p>Registre seu raciocínio. Você pode revisar e ampliar sua resposta depois.</p></div><span class="month-chip">' + String(item.moduleIndex + 1).padStart(2, "0") + "." + String(item.lessonIndex + 1).padStart(2, "0") + "</span></div>" +
+    '<label class="field-label" for="lesson-answer">Resposta ao desafio</label><textarea id="lesson-answer" data-lesson-field="answer" placeholder="Descreva seu raciocínio, evidências, dúvidas e decisões...">' + esc(record.answer) + "</textarea>" +
+    '<label class="field-label" for="lesson-reflection">O que aprendi / o que ainda preciso validar</label><textarea id="lesson-reflection" data-lesson-field="reflection" style="min-height:96px" placeholder="Registre um aprendizado e uma pergunta que continua em aberto.">' + esc(record.reflection) + "</textarea>" +
+    '<div class="button-row"><label class="field-label" for="lesson-status" style="margin:0">Status da aula</label><select id="lesson-status" class="status-select" data-lesson-status="' + item.id + '">' + statusOptions(record.status) + '</select><button class="button" type="button" data-action="start" data-lesson="' + item.id + '">Começar aula</button><button class="button primary" type="button" data-action="complete" data-lesson="' + item.id + '">Concluir aula</button></div>' +
+    '<div class="review-box"><h3 class="review-label">Revisão crítica no estilo code review</h3><p class="review-note">Gere um pedido de revisão para conversar com a mentora no ChatGPT. Depois, cole o parecer aqui para mantê-lo junto da resposta e comparar suas próximas versões.</p><div class="button-row"><button class="button dark" type="button" data-action="review" data-lesson="' + item.id + '">Copiar pedido e abrir ChatGPT</button><span class="small-text">' + esc(reviewStatus) + '</span></div><label class="field-label" for="lesson-review">Parecer recebido / pontos de revisão</label><textarea id="lesson-review" data-lesson-field="review" style="min-height:126px" placeholder="Cole aqui o review crítico: pontos fortes, lacunas, riscos, perguntas e próximos ajustes...">' + esc(record.review) + '</textarea><div class="button-row"><button class="button small" type="button" data-action="review-received" data-lesson="' + item.id + '">Marcar parecer como recebido</button></div></div></article></div>' +
+    '<aside class="lesson-aside"><article class="card tip-card"><div class="eyebrow">Uma dica por vez</div><p>' + esc(item.tip) + '</p></article><article class="card next-mini"><div class="eyebrow">Prévia da próxima aula</div>' + preview + '</article><article class="card"><div class="eyebrow">Progresso deste módulo</div><h3 style="margin:9px 0 13px">' + esc(item.module.title) + '</h3><div class="progress-track"><span style="width:' + (moduleDone(item.module) / 6 * 100) + '%"></span></div><div class="module-foot"><span>' + moduleDone(item.module) + ' de 6 concluídas</span><span>' + Math.round(moduleDone(item.module) / 6 * 100) + "%</span></div></article></aside></div>";
+}
+function renderCurriculum() {
+  document.querySelector("#view-curriculum").innerHTML =
+    intro("Trilha de aprendizagem", "Seu curso de 72 aulas.", "Os módulos seguem do entendimento de produto ao capstone. Abra qualquer aula para registrar respostas, status e revisões.") +
+    '<div class="callout" style="margin-bottom:15px">A aula atual é destacada em roxo. O status pode ser atualizado a qualquer momento e os registros ficam associados à aula.</div><div class="curriculum">' +
+    modules.map(function (module, index) {
+      var done = moduleDone(module);
+      var open = module.lessons.some(function (item) { return item.id === state.activeLessonId; });
+      var rows = module.lessons.map(function (item, lessonIndex) {
+        var record = lessonRecord(item.id);
+        var active = item.id === state.activeLessonId;
+        return '<div class="lesson-row ' + (active ? "current" : "") + '"><div class="lesson-row-title"><span class="status-dot ' + record.status + '" aria-hidden="true"></span><button type="button" data-open-lesson="' + item.id + '">Aula ' + String(lessonIndex + 1).padStart(2, "0") + " · " + esc(item.title) + (active ? " — aula em foco" : "") + '</button></div><span class="status-text">' + statusLabel(record.status) + "</span></div>";
+      }).join("");
+      return '<details class="card module-accordion" ' + (open ? "open" : "") + '><summary><span class="module-summary-title"><span class="module-index">' + String(index + 1).padStart(2, "0") + '</span><span><strong>' + esc(module.title) + '</strong><small>' + esc(module.focus) + '</small></span></span><span class="month-chip">' + done + "/6 concluídas</span></summary>" + rows + "</details>";
+    }).join("") + "</div>";
+}
+function renderPractice() {
+  var selected = practiceAreas.find(function (area) { return area.id === state.activePracticeId; }) || practiceAreas[0];
+  var record = practiceRecord(selected.id);
+  var cards = practiceAreas.map(function (area) {
+    var entry = practiceRecord(area.id);
+    var filled = [entry.context, entry.evidence, entry.decision, entry.next].filter(function (value) { return flat(value); }).length;
+    return '<button type="button" class="card practice-card ' + (selected.id === area.id ? "selected" : "") + '" data-practice="' + area.id + '"><span class="pill">' + filled + "/4 partes registradas</span><h3>" + esc(area.title) + '</h3><p>' + esc(area.subtitle) + "</p></button>";
+  }).join("");
+  var fields = [["context", "Contexto e problema", "O que está acontecendo e para quem?"], ["evidence", "Evidências e pesquisa", "Que observações, dados ou fontes sustentam sua leitura?"], ["decision", "Hipótese ou decisão", "O que você está propondo investigar ou decidir?"], ["next", "Próxima ação", "Qual é o próximo passo e como você saberá se aprendeu?"]];
+  var inputs = fields.map(function (field) {
+    return '<div><label class="field-label" for="practice-' + field[0] + '">' + field[1] + '</label><textarea id="practice-' + field[0] + '" data-practice-field="' + field[0] + '" style="min-height:112px" placeholder="' + field[2] + '">' + esc(record[field[0]]) + "</textarea></div>";
+  }).join("");
+  var related = selected.related.map(function (moduleId) {
+    var module = modules.find(function (entry) { return entry.id === moduleId; });
+    return '<button type="button" class="chip" data-module="' + moduleId + '">' + esc(module.title) + "</button>";
+  }).join("");
+  document.querySelector("#view-practice").innerHTML =
+    intro("Laboratório de aplicação", "Leve os conceitos para o trabalho.", "Registre artefatos reais da sua jornada de PO. As notas aqui podem ser retomadas, revisadas e conectadas às aulas relacionadas.") +
+    '<div class="grid practice-grid">' + cards + '</div><article class="card practice-form"><div class="eyebrow">Caderno de aplicação</div><h2 style="margin-top:7px">' + esc(selected.title) + '</h2><p class="muted">' + esc(selected.subtitle) + '</p><div class="practice-prompt">' + esc(selected.prompt) + '</div><div class="grid skill-grid">' + inputs + '</div><div class="separator"></div><h3>Aulas relacionadas</h3><div class="focus-meta">' + related + '</div><label class="field-label" for="practice-status">Estado do artefato</label><select id="practice-status" class="status-select" data-practice-status="' + selected.id + '">' +
+    '<option value="not_started" ' + (record.status === "not_started" ? "selected" : "") + '>Ainda não iniciado</option><option value="in_progress" ' + (record.status === "in_progress" ? "selected" : "") + '>Em elaboração</option><option value="review" ' + (record.status === "review" ? "selected" : "") + '>Pronto para revisão</option><option value="applied" ' + (record.status === "applied" ? "selected" : "") + '>Aplicado no contexto</option></select></article>';
+}
+function renderHistory() {
+  var rows = lessons.map(function (item) { return { item: item, record: lessonRecord(item.id) }; })
+    .filter(function (entry) { return entry.record.status !== "not_started" || flat(entry.record.answer + entry.record.review + entry.record.reflection); })
+    .sort(function (a, b) { return Date.parse(b.record.updatedAt || b.record.completedAt || 0) - Date.parse(a.record.updatedAt || a.record.completedAt || 0); });
+  var practices = practiceAreas.map(function (area) { return { area: area, record: practiceRecord(area.id) }; })
+    .filter(function (entry) { return [entry.record.context, entry.record.evidence, entry.record.decision, entry.record.next].some(function (value) { return flat(value); }); })
+    .sort(function (a, b) { return Date.parse(b.record.updatedAt || 0) - Date.parse(a.record.updatedAt || 0); });
+  var lessonHistory = rows.length ? '<div class="history-list">' + rows.map(function (entry) {
+    var item = entry.item;
+    var record = entry.record;
+    var excerpt = record.answer ? " · Resposta: " + esc(flat(record.answer).slice(0, 125)) + (flat(record.answer).length > 125 ? "…" : "") : " · Sem resposta registrada";
+    return '<article class="card history-row"><span class="status-dot ' + record.status + '" aria-hidden="true"></span><div><button type="button" class="button small subtle" data-open-lesson="' + item.id + '">M' + String(item.moduleIndex + 1).padStart(2, "0") + " · " + esc(item.title) + '</button><p>' + statusLabel(record.status) + excerpt + (record.review ? " · Parecer salvo" : "") + '</p></div><span class="history-date">' + dateLabel(record.updatedAt || record.completedAt) + "</span></article>";
+  }).join("") + "</div>" : '<div class="card empty"><strong>Seu histórico começa com a primeira aula.</strong>Registre uma resposta ou atualize o status para criar o primeiro marco.</div>';
+  var practiceHistory = practices.length ? '<div class="history-list">' + practices.map(function (entry) {
+    var text = flat(entry.record.decision || entry.record.context || entry.record.evidence || entry.record.next);
+    return '<article class="card history-row"><span class="status-dot ' + (entry.record.status === "applied" ? "completed" : "in_progress") + '"></span><div><button type="button" class="button small subtle" data-practice="' + entry.area.id + '">' + esc(entry.area.title) + '</button><p>' + esc(text.slice(0, 135)) + "</p></div><span class=\"history-date\">" + dateLabel(entry.record.updatedAt) + "</span></article>";
+  }).join("") + "</div>" : '<div class="card empty"><strong>Seu caderno de aplicação ainda está vazio.</strong>Escolha uma área prática e registre contexto, evidências e próxima ação.</div>';
+  document.querySelector("#view-history").innerHTML =
+    intro("Registro longitudinal", "Histórico da mentoria.", "Respostas, estados e revisões ficam ligados às aulas para que você possa comparar decisões e evolução ao longo dos 12 meses.") +
+    '<div class="section-head"><div><div class="eyebrow">Aulas</div><h2>' + rows.length + ' aulas com atividade</h2><p>Ordenadas pela última atualização.</p></div></div>' + lessonHistory +
+    '<div class="section-head"><div><div class="eyebrow">Artefatos</div><h2>' + practices.length + ' áreas com registros</h2><p>Aplicações práticas que continuam disponíveis ao longo da jornada.</p></div></div>' + practiceHistory;
+}
+function renderSkills() {
+  var cards = competencies.map(function (skill) {
+    var related = lessons.filter(function (item) { return item.skills.indexOf(skill) >= 0; });
+    var touched = related.filter(function (item) {
+      var record = lessonRecord(item.id);
+      return record.status !== "not_started" || record.answer || record.reflection;
+    }).length;
+    var done = related.filter(function (item) { return lessonRecord(item.id).status === "completed"; }).length;
+    var ratio = related.length ? Math.round(touched / related.length * 100) : 0;
+    return '<article class="card skill-row"><div><strong>' + esc(skill) + '</strong><small>' + touched + " de " + related.length + ' aulas com registro</small></div><div class="skill-track" aria-label="' + ratio + '% trabalhado"><span style="width:' + ratio + '%"></span></div><span class="status-text">' + done + " concluídas</span></article>";
+  }).join("");
+  document.querySelector("#view-skills").innerHTML =
+    intro("Mapa de desenvolvimento", "Competências trabalhadas.", "A visão abaixo usa os registros e status das aulas como evidência de prática. Ela não é uma avaliação de proficiência.") +
+    '<div class="callout" style="margin-bottom:16px">Acompanhe onde você já praticou e onde ainda faltam registros. Use as respostas e revisões como evidências para conversas de desenvolvimento.</div><div class="grid skill-grid">' + cards + "</div>";
+}
+function render() {
+  updateProgressRail();
+  if (currentView === "overview") renderOverview();
+  else if (currentView === "curriculum") renderCurriculum();
+  else if (currentView === "lesson") renderLesson();
+  else if (currentView === "practice") renderPractice();
+  else if (currentView === "history") renderHistory();
+  else if (currentView === "skills") renderSkills();
+}
+function setLessonStatus(id, status) {
+  var record = lessonRecord(id);
+  record.status = status;
+  record.updatedAt = new Date().toISOString();
+  if (status === "completed") record.completedAt = record.completedAt || record.updatedAt;
+  else record.completedAt = null;
+  state.lessons[id] = record;
+  scheduleSave();
+  render();
+}
+function setPracticeStatus(id, status) {
+  var record = practiceRecord(id);
+  record.status = status;
+  record.updatedAt = new Date().toISOString();
+  state.practices[id] = record;
+  scheduleSave();
+  render();
+}
+function updateLessonField(field, value) {
+  var item = findLesson(state.activeLessonId);
+  var record = lessonRecord(item.id);
+  record[field] = value;
+  record.updatedAt = new Date().toISOString();
+  state.lessons[item.id] = record;
+  scheduleSave();
+}
+function updatePracticeField(field, value) {
+  var record = practiceRecord(state.activePracticeId);
+  record[field] = value;
+  record.updatedAt = new Date().toISOString();
+  state.practices[state.activePracticeId] = record;
+  scheduleSave();
+}
+function reviewPrompt(item, record) {
+  return "Atue como uma mentora experiente de Product Management e faça uma revisão crítica da minha resposta no estilo code review. Seja direta, respeitosa e específica; cite trechos da minha resposta como evidência. Não escreva a solução pronta nem reescreva todo o exercício.\n\nAula: " + item.module.title + " — " + item.title + "\nObjetivo: " + item.objective + "\nDesafio: " + item.challenge + "\nCompetências: " + item.skills.join(", ") + "\n\nMinha resposta:\n" + (record.answer || "(Ainda não registrei uma resposta.)") + "\n\nOrganize o review em: (1) pontos fortes que têm evidência, (2) lacunas ou premissas não sustentadas, (3) riscos e perguntas difíceis, (4) comentários por severidade — bloqueante, importante ou sugestão — sem inventar dados, e (5) próximo ajuste recomendado como pergunta ou pista, não como resposta pronta. Se faltar contexto, pergunte antes de concluir.";
+}
+function openLesson(id) {
+  state.activeLessonId = id;
+  scheduleSave();
+  switchView("lesson");
+}
+document.addEventListener("click", async function (event) {
+  var nav = event.target.closest("[data-view]");
+  if (nav) { switchView(nav.dataset.view); return; }
+  var open = event.target.closest("[data-open-lesson]");
+  if (open) { openLesson(open.dataset.openLesson); return; }
+  var moduleButton = event.target.closest("[data-module]");
+  if (moduleButton) {
+    var module = modules.find(function (entry) { return entry.id === moduleButton.dataset.module; });
+    var targetLesson = module && (module.lessons.find(function (item) { return lessonRecord(item.id).status !== "completed"; }) || module.lessons[0]);
+    if (targetLesson) openLesson(targetLesson.id);
+    return;
+  }
+  var practiceButton = event.target.closest("[data-practice]");
+  if (practiceButton) {
+    state.activePracticeId = practiceButton.dataset.practice;
+    scheduleSave();
+    switchView("practice");
+    return;
+  }
+  var action = event.target.closest("[data-action]");
+  if (!action) return;
+  var id = action.dataset.lesson;
+  var record = lessonRecord(id);
+  if (action.dataset.action === "start") {
+    if (record.status === "not_started") setLessonStatus(id, "in_progress");
+    else showToast("A aula já está em andamento.");
+  } else if (action.dataset.action === "complete") {
+    setLessonStatus(id, "completed");
+    var next = lessons.find(function (item) { return item.id !== id && lessonRecord(item.id).status !== "completed"; });
+    if (next) {
+      state.activeLessonId = next.id;
+      scheduleSave();
+      render();
+      showToast("Aula concluída. A próxima aula ficou em foco.");
+    } else showToast("Trilha concluída. Parabéns pelo capstone.");
+  } else if (action.dataset.action === "review") {
+    var item = findLesson(id);
+    record.reviewRequestedAt = new Date().toISOString();
+    if (record.status !== "completed") record.status = "review_requested";
+    record.updatedAt = record.reviewRequestedAt;
+    state.lessons[id] = record;
+    scheduleSave();
+    try {
+      var chatTab = window.open("https://chatgpt.com/", "_blank", "noopener,noreferrer");
+      await navigator.clipboard.writeText(reviewPrompt(item, record));
+      if (!chatTab) showToast("Pedido copiado. Abra o ChatGPT e cole para receber a revisão.");
+      else showToast("Pedido copiado. Cole na conversa e registre o parecer nesta aula.");
+    } catch (error) { showToast("Não consegui copiar automaticamente. Verifique a permissão da área de transferência."); }
+    render();
+  } else if (action.dataset.action === "review-received") {
+    record.reviewReceivedAt = new Date().toISOString();
+    record.updatedAt = record.reviewReceivedAt;
+    state.lessons[id] = record;
+    scheduleSave();
+    render();
+    showToast("Parecer registrado no histórico da aula.");
+  }
+});
+document.addEventListener("input", function (event) {
+  if (event.target.dataset.lessonField) updateLessonField(event.target.dataset.lessonField, event.target.value);
+  if (event.target.dataset.practiceField) updatePracticeField(event.target.dataset.practiceField, event.target.value);
+});
+document.addEventListener("change", function (event) {
+  if (event.target.dataset.lessonStatus) setLessonStatus(event.target.dataset.lessonStatus, event.target.value);
+  if (event.target.dataset.practiceStatus) setPracticeStatus(event.target.dataset.practiceStatus, event.target.value);
+});
+document.querySelector("#export-backup").addEventListener("click", function () {
+  var payload = Object.assign({}, state, { exportedAt: new Date().toISOString(), format: "jornada-po-backup-v1" });
+  var blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
+  var link = document.createElement("a");
+  link.href = URL.createObjectURL(blob);
+  link.download = "jornada-po-backup-" + new Date().toISOString().slice(0, 10) + ".json";
+  link.click();
+  URL.revokeObjectURL(link.href);
+  showToast("Backup exportado.");
+});
+document.querySelector("#import-backup").addEventListener("change", async function (event) {
+  var file = event.target.files && event.target.files[0];
+  if (!file) return;
+  try {
+    var imported = JSON.parse(await file.text());
+    if (imported.schema !== 1 || !imported.lessons || !imported.practices) throw new Error("invalid");
+    if (!window.confirm("Importar este backup vai substituir os registros atuais desta jornada. Deseja continuar?")) return;
+    setState(imported);
+    persistLocal();
+    await saveRemote();
+    render();
+    showToast("Registros importados e sincronizados.");
+  } catch (error) {
+    showToast("Arquivo inválido. Use um backup exportado pela Jornada Product Owner.");
+  } finally { event.target.value = ""; }
+});
+await loadState();
+render();
+
+</script>
+</body>
+</html>
